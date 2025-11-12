@@ -1,0 +1,10 @@
+{
+  "name": "mixid",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "crypto": "^1.0.1",
+    "ytdl-core": "^4.11.5"
+  }
+}

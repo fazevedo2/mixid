@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "functions": {
+    "api/mixid.js": {
+      "runtime": "nodejs18.x",
+      "maxDuration": 30,
+      "memory": 512
+    }
+  }
+}
